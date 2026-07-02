@@ -1,0 +1,9 @@
+# -------- cgltf-config.cmake.in ----------------------------------
+@PACKAGE_INIT@
+
+# 2. Import the exported targets created by install(EXPORT cgltf-targets …)
+include("${CMAKE_CURRENT_LIST_DIR}/cgltf-targets.cmake")
+
+# 3. Convenience variables
+set(CGLTF_FOUND     TRUE)
+set(CGLTF_VERSION   "@PACKAGE_VERSION@")
